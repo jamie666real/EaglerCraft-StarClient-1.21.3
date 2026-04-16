@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legend Tech Launcher</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #0b1220;
+      --panel: #111a2d;
+      --text: #e8eefc;
+      --muted: #b3c1e6;
+      --accent: #5ab4ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: radial-gradient(circle at top, #173058, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    main {
+      width: min(760px, 100%);
+      background: color-mix(in srgb, var(--panel) 92%, black);
+      border: 1px solid #2b3f66;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background: #0c1322;
+      border: 1px solid #26395d;
+      border-radius: 6px;
+      padding: 2px 6px;
+      color: #d7e2ff;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Legend Tech Launcher</h1>
+    <p>
+      This deployment is serving correctly. This repository contains server assets for Eaglercraft/Bungee setup rather than a traditional web app build.
+    </p>
+    <ul>
+      <li>Primary setup guide: <a href="/readme.md">/readme.md</a></li>
+      <li>Server files directory: <a href="/server/">/server/</a></li>
+      <li>Bungee files directory: <a href="/bungee/">/bungee/</a></li>
+      <li>Bundled server variant: <a href="/Eaglercraft-1.21.4-Server/">/Eaglercraft-1.21.4-Server/</a></li>
+    </ul>
+    <p style="margin-top:16px;">
+      To run locally, use the commands in <code>readme.md</code>.
+    </p>
+  </main>
+</body>
+</html>
