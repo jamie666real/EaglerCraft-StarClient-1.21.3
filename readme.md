@@ -16,3 +16,14 @@ Step 5 (Optional): to add plugins go to server>plugins and upload them there and
 <br>
 <br>
 Note: Remember this server is free and so it is not going to be online 24/7 or lag free so i recommend installing the plugin "Clear Lag" which automatically clears entitys
+<br>
+<br>
+Java Minecraft 1.21.11:
+This repo does not include Minecraft Java client code.
+To play legally, install the official Minecraft Launcher, sign in with a licensed account, select version `1.21.11`, and connect to this server using `<server-ip>:25565`.
+<br>
+<br>
+EaglercraftX 1.12.1 client:
+1. Start `server.jar` and `bungee.jar`.
+2. Open `http://YOUR_DOMAIN_OR_IP:8081/` in your browser.
+3. Click **Open 1.12.x Client** and connect with `wss://YOUR_DOMAIN_OR_IP:8081`.
